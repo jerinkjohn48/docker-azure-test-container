@@ -1,0 +1,16 @@
+services:
+  app1:
+    build: ./app1
+    container_name: app1
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    ports:
+      - "7200:8080"   # host 8081 -> container 8080
+
+  app2:
+    build: ./app2
+    container_name: app2
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    ports:
+      - "7201:8080"   # host 8082 -> container 8080

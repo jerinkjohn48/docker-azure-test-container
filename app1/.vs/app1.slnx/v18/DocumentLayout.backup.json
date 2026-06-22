@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Docker study\\app1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06F281BE-87EF-487A-8A25-312BC8FC6883}|Solution Items{06F281BE-87EF-487A-8A25-312BC8FC6883}|C:\\Docker study\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Docker study\\docker-compose.yml",
+              "RelativeDocumentMoniker": "..\\docker-compose.yml",
+              "ToolTip": "C:\\Docker study\\docker-compose.yml",
+              "RelativeToolTip": "..\\docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-06-18T01:36:44.998Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

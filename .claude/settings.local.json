@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(docker version *)",
+      "PowerShell(dotnet build *)",
+      "PowerShell(docker exec app1 *)",
+      "PowerShell(docker compose up *)",
+      "PowerShell(Start-Sleep -Seconds 2; try { $r = Invoke-WebRequest -Uri \"http://localhost:8081/swagger\" -UseBasicParsing -MaximumRedirection 0 -ErrorAction Stop; \"Status: $\\($r.StatusCode\\)\" } catch { \"Status: $\\($_.Exception.Response.StatusCode.value__\\)\" })",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri \"http://localhost:8081/swagger\" -UseBasicParsing -MaximumRedirection 0 -ErrorAction Stop } catch { $r = $_.Exception.Response }; \"Location: $\\($r.Headers.Location\\)\"; Write-Output \"--- try /swagger/ ---\"; try { $r2 = Invoke-WebRequest -Uri \"http://localhost:8081/swagger/index.html\" -UseBasicParsing -ErrorAction Stop; \"index.html Status: $\\($r2.StatusCode\\)\" } catch { \"index.html err: $\\($_.Exception.Message\\)\" })",
+      "PowerShell(docker compose ps *)"
+    ]
+  }
+}
